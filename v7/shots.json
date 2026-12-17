@@ -1,0 +1,92 @@
+[
+  {
+    "name": "越過三民路",
+    "start": 1,
+    "end": 240,
+    "seconds": 10
+  },
+  {
+    "name": "校門與警衛室",
+    "start": 241,
+    "end": 384,
+    "seconds": 6
+  },
+  {
+    "name": "孔子像與月牙花台",
+    "start": 385,
+    "end": 504,
+    "seconds": 5
+  },
+  {
+    "name": "德賢樓與風雨走廊",
+    "start": 505,
+    "end": 672,
+    "seconds": 7
+  },
+  {
+    "name": "凱旋樓與前庭",
+    "start": 673,
+    "end": 816,
+    "seconds": 6
+  },
+  {
+    "name": "拱廊與校旗",
+    "start": 817,
+    "end": 936,
+    "seconds": 5
+  },
+  {
+    "name": "教學區水池",
+    "start": 937,
+    "end": 1104,
+    "seconds": 7
+  },
+  {
+    "name": "屋脊與中庭",
+    "start": 1105,
+    "end": 1272,
+    "seconds": 7
+  },
+  {
+    "name": "學海一樓走廊內景",
+    "start": 1273,
+    "end": 1392,
+    "seconds": 5
+  },
+  {
+    "name": "定得樓",
+    "start": 1393,
+    "end": 1536,
+    "seconds": 6
+  },
+  {
+    "name": "雙語小學弧形入口",
+    "start": 1537,
+    "end": 1680,
+    "seconds": 6
+  },
+  {
+    "name": "雙球場與操場",
+    "start": 1681,
+    "end": 1848,
+    "seconds": 7
+  },
+  {
+    "name": "看台與跑道",
+    "start": 1849,
+    "end": 1968,
+    "seconds": 5
+  },
+  {
+    "name": "掠過下沉操場",
+    "start": 1969,
+    "end": 2088,
+    "seconds": 5
+  },
+  {
+    "name": "從林帶回望校園",
+    "start": 2089,
+    "end": 2256,
+    "seconds": 7
+  }
+]

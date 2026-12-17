@@ -1,0 +1,32 @@
+{
+  "objects": 5492,
+  "start": 1,
+  "end": 2256,
+  "camera": "V7 空拍巡禮",
+  "rigs": 47,
+  "packed": [
+    "aerial_asphalt_01_diff_2k.jpg",
+    "aerial_asphalt_01_rough_1k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_rough_1k.jpg",
+    "concrete_wall_007_diff_2k.jpg",
+    "concrete_wall_007_rough_1k.jpg",
+    "grass_ground_diff_2k.jpg",
+    "grass_ground_rough_1k.jpg",
+    "japanese_camphor_bark_diff_2k.jpg",
+    "japanese_camphor_bark_rough_1k.jpg",
+    "kloofendal_48d_partly_cloudy_puresky_4k.hdr",
+    "leafy_grass_diff_2k.jpg",
+    "leafy_grass_rough_1k.jpg",
+    "spray0.png",
+    "spray1.png",
+    "spray2.png",
+    "spray3.png",
+    "spray4.png",
+    "spray5.png",
+    "white_plaster_02_diff_2k.jpg",
+    "white_plaster_02_rough_1k.jpg"
+  ],
+  "unpacked": [],
+  "source_files_verified": 28
+}

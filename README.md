@@ -1,6 +1,28 @@
 # 大華中學校園 3D 模型與動畫
 
-## 最新版本：v5 校舍、人物與校歌字幕
+## v7｜大華中學校園巡禮 · 4K 寫實材質版
+
+[播放校歌字幕版](https://github.com/FW1201/dahua-campus-flyover/releases/download/v7.0.0/dahua-v7-4K-school-song.mp4)　·　[無字無聲版](https://github.com/FW1201/dahua-campus-flyover/releases/download/v7.0.0/dahua-v7-4K-clean.mp4)　·　[可編輯 Blender 場景](v7/dahua-campus-v7.blend)
+
+94 秒、3840 × 2160、24 fps。更新建築表面、樹冠枝葉、學生步態與天空光，並以實景和前版畫面並排比對。
+
+[24 秒動態對照](v7/dahua-v6-v7-motion.mp4)　·　[九組實景對照](v7/comparison.jpg)　·　[15 段分鏡](v7/shots.jpg)　·　[製作方法與推估範圍](v7/README.md)　·　[成片檢查](v7/verification.json)
+
+[下載四支 4K 影片與雜湊清單](https://github.com/FW1201/dahua-campus-flyover/releases/tag/v7.0.0) · [本機檔案取用方式](v7/README.md#取得影片)
+
+![大華中學校園巡禮 v7](v7/cover.jpg)
+
+## v6｜大華中學校園巡禮 · 4K
+
+[播放校歌字幕版](https://github.com/FW1201/dahua-campus-flyover/releases/download/v7.0.0/dahua-v6-4K-school-song.mp4)　·　[無字無聲版](https://github.com/FW1201/dahua-campus-flyover/releases/download/v7.0.0/dahua-v6-4K-clean.mp4)　·　[可編輯 Blender 場景](v6/dahua-campus-v6.blend)
+
+依空拍與校舍照片重建校門、前庭、德賢樓、凱旋樓弧頂、林帶與運動場，保留 47 名學生和原速校歌。15 段鏡頭共 94 秒，3840 × 2160、24 fps。
+
+[實景與兩版對照](v6/comparison.jpg)　·　[15 段分鏡](v6/shots.jpg)　·　[製作方式與推估範圍](v6/README.md)　·　[成片檢查](v6/verification.json)
+
+![大華中學校園巡禮 v6](v6/cover.jpg)
+
+## 先前版本：v5 校舍、人物與校歌字幕
 
 [模型與來源](v5/README.md)：修補 1:12、1:22 附近的立面問題，新增粗體立體招牌與 47 名匿名學生行走；維持日景，已完成 94 秒、2560×1440、24 fps。含大華中學封面、使用者提供的原速校歌與分句繁體歌詞。
 

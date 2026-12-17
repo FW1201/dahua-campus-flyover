@@ -1,0 +1,96 @@
+{
+  "url": "https://www.youtube.com/watch?v=58FXb8irbyg",
+  "title": "DFLY7350 桃園楊梅區大華高中",
+  "local_video": "../assets/reference-drone.mp4",
+  "thumbnail_comparison": {
+    "source": "https://i.ytimg.com/vi/58FXb8irbyg/hqdefault.jpg",
+    "crop_xyxy": [
+      0,
+      45,
+      480,
+      315
+    ],
+    "grayscale_size": [
+      160,
+      90
+    ],
+    "frame_index_zero_based": 1555,
+    "seconds": 51.88517,
+    "frames_tested": 3963,
+    "mae_8bit": 4.226736
+  },
+  "assets": [
+    {
+      "path": "../assets/reference-drone.mp4",
+      "sha256": "68c7abe135bdbf6737eae60b60b415b279451777eb02f2a2c167ba58de053428"
+    },
+    {
+      "path": "../assets/reference-aerial.jpeg",
+      "sha256": "1c78a86a44d6175334fadc313bf2680d843a0ff3c9d61f148766703a0cc33d82"
+    },
+    {
+      "path": "../v3/reference/凱旋樓.jpeg",
+      "sha256": "0231ece363ed934ac43fc15319dff95b8934884659b9c9e42da27e8fa488785e"
+    },
+    {
+      "path": "../v3/reference/大華中學_定得樓_-_panoramio.jpg",
+      "sha256": "aef6a6ec7a6c92892ca44a83cfc4b10a246f3ae691af7b8ab631bfcd839bac4d"
+    },
+    {
+      "path": "../v3/reference/教學區水池.jpg",
+      "sha256": "b853c37d9e36398f4a81e005ab7504862bb4c61f0ca6a041090c14cf5cd2b579"
+    },
+    {
+      "path": "../v3/reference/校舍前棟細節.jpeg",
+      "sha256": "2439f5cfddf2831b34603eb6ea4c5f958ace3b58158e9473ba99abca64f2dc4d"
+    },
+    {
+      "path": "../v5/reference/provided/前庭外環風雨走廊.jpg",
+      "sha256": "2ea5fe31ab773240e236cc9e8934a4bb99fc847150d04e1db061aede4204036b"
+    },
+    {
+      "path": "../v5/reference/provided/前庭行政樓細節.jpeg",
+      "sha256": "4eb80c18f3c35eac51ee4e4d5e7025e1b14541361580ece549d4e54dcc00676b"
+    },
+    {
+      "path": "../v5/reference/provided/小學部_校方網站立面參考.jpg",
+      "sha256": "c6b5eea2ce3dfee283a92971361f87b6748e4c69ea72f9b89c9abcea4efc6a6c"
+    },
+    {
+      "path": "../v5/reference/provided/操場圖片.jpg",
+      "sha256": "5c34f58aa0a0aed54004f47d41456ad77989f06d2c2753b13f7cf790960e79bc"
+    },
+    {
+      "path": "../v5/reference/provided/教室內部空間細節.jpeg",
+      "sha256": "e924f7f192ad9f2e152863524dd76234c290aa05773fc1009083025dcf7dd1b2"
+    },
+    {
+      "path": "../v5/reference/provided/校門口孔子雕像.jpeg",
+      "sha256": "b88a35aed4c520eab29b6dac42b5b06c8bf267249fd0e39e9ba99f984f8cc91a"
+    },
+    {
+      "path": "../v5/reference/provided/校門圖片細節.jpeg",
+      "sha256": "cbd7b6aaeb3770e8cb7a28a295eb888787519e054d78d5da89252eacb1cf0ee5"
+    },
+    {
+      "path": "../v5/reference/provided/空拍校地.jpg",
+      "sha256": "a38ca894bf63f95b48c159fcdfe2815fa6481f12a4d6f4f85fb0a5d542c1de61"
+    },
+    {
+      "path": "../v5/music/dahua-school-song.mp3",
+      "sha256": "d6f11aca59c41fe711efa51df87afb4e8a11ae67200a1943d09358274f63e6ec"
+    },
+    {
+      "path": "../v5/music/lyrics-timing.json",
+      "sha256": "a1e797f52bd9e72d761cf77b2f096cfb2be9c38d53586d67d0a701717f761eba"
+    },
+    {
+      "path": "../v5/music/lyrics.srt",
+      "sha256": "3d69572adf60d6b20c344e90e65e6df7d3f02f7afb49463cd8e52f90d9300851"
+    },
+    {
+      "path": "../v5/fonts/NotoSansCJKtc-Bold.otf",
+      "sha256": "3ee160e5015106e3ec1a394301df54fa9bbbf8a251519984aec5c0abc50840c0"
+    }
+  ]
+}

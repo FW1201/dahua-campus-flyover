@@ -1,0 +1,21 @@
+{
+  "L": {
+    "lateral_knee_error_max_m": 3.813622146844886e-05,
+    "ankle_height_interval_m": [
+      0.11999953746795654,
+      0.2179995242757235
+    ],
+    "knee_forward_of_hip_ankle_midpoint_fraction": 1.0
+  },
+  "R": {
+    "lateral_knee_error_max_m": 4.05567548242558e-05,
+    "ankle_height_interval_m": [
+      0.11999952244932707,
+      0.21799940208620455
+    ],
+    "knee_forward_of_hip_ankle_midpoint_fraction": 1.0
+  },
+  "samples_per_side": 106032,
+  "camera_min_translation_per_frame_m": 0.042768143117427826,
+  "scope": "Local knee and ankle coordinates, no mesh or path contact inference"
+}

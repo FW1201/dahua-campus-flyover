@@ -1,0 +1,146 @@
+{
+  "resolution": [
+    224,
+    126
+  ],
+  "metric": "Adjacent frame mean absolute luma difference, 8-bit. Limited to detection of large visual discontinuities.",
+  "strongest_14_transitions": [
+    241,
+    385,
+    505,
+    673,
+    817,
+    937,
+    1105,
+    1273,
+    1393,
+    1537,
+    1681,
+    1849,
+    1969,
+    2089
+  ],
+  "matches_shot_list": true,
+  "shots": [
+    {
+      "name": "越過三民路",
+      "cut_before": null,
+      "max_inside": 2.138,
+      "max_at": 145,
+      "median_inside": 1.759,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "校門與警衛室",
+      "cut_before": 53.207,
+      "max_inside": 3.992,
+      "max_at": 351,
+      "median_inside": 3.365,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "孔子像與月牙花台",
+      "cut_before": 69.125,
+      "max_inside": 11.049,
+      "max_at": 458,
+      "median_inside": 9.732,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "德賢樓與風雨走廊",
+      "cut_before": 60.447,
+      "max_inside": 6.977,
+      "max_at": 550,
+      "median_inside": 5.814,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "凱旋樓與前庭",
+      "cut_before": 50.843,
+      "max_inside": 3.403,
+      "max_at": 693,
+      "median_inside": 2.203,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "拱廊與校旗",
+      "cut_before": 63.81,
+      "max_inside": 3.171,
+      "max_at": 878,
+      "median_inside": 2.777,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "教學區水池",
+      "cut_before": 70.79,
+      "max_inside": 10.009,
+      "max_at": 1027,
+      "median_inside": 8.591,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "屋脊與中庭",
+      "cut_before": 60.218,
+      "max_inside": 7.549,
+      "max_at": 1180,
+      "median_inside": 6.477,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "學海一樓走廊內景",
+      "cut_before": 64.332,
+      "max_inside": 10.41,
+      "max_at": 1324,
+      "median_inside": 6.765,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "定得樓",
+      "cut_before": 67.179,
+      "max_inside": 3.661,
+      "max_at": 1463,
+      "median_inside": 3.304,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "雙語小學弧形入口",
+      "cut_before": 54.257,
+      "max_inside": 4.966,
+      "max_at": 1538,
+      "median_inside": 3.011,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "雙球場與操場",
+      "cut_before": 55.299,
+      "max_inside": 2.574,
+      "max_at": 1729,
+      "median_inside": 2.321,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "看台與跑道",
+      "cut_before": 50.606,
+      "max_inside": 2.809,
+      "max_at": 1858,
+      "median_inside": 2.308,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "掠過下沉操場",
+      "cut_before": 40.814,
+      "max_inside": 2.337,
+      "max_at": 2017,
+      "median_inside": 2.145,
+      "identical_adjacent_samples": 0
+    },
+    {
+      "name": "從林帶回望校園",
+      "cut_before": 50.782,
+      "max_inside": 1.659,
+      "max_at": 2161,
+      "median_inside": 1.405,
+      "identical_adjacent_samples": 0
+    }
+  ]
+}

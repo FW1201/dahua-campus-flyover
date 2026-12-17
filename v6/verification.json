@@ -1,0 +1,70 @@
+{
+  "source_mp3_sha256": "d6f11aca59c41fe711efa51df87afb4e8a11ae67200a1943d09358274f63e6ec",
+  "blend_sha256": "0de5bc17bbc83aace314418ab677fdd4665a0eeec3b34bc5cb2c4fefd778aceb",
+  "shots": 15,
+  "cues": 18,
+  "editions": {
+    "dahua-v6-4K-clean.mp4": {
+      "width": 3840,
+      "height": 2160,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "nb_frames": "2256",
+      "duration": "94.000000",
+      "avg_frame_rate": "24/1",
+      "bit_rate": "78205436",
+      "color_space": "bt709",
+      "sha256": "79f56bec3ae48d2f02efaacc438aef2fedccd9109e98e35e8d1d45a88903d5d1",
+      "bytes": 918930063,
+      "full_decode": true,
+      "luma_range": [
+        87.93794250488281,
+        156.47103881835938
+      ],
+      "identical_sample_pairs": 0
+    },
+    "dahua-v6-4K-school-song.mp4": {
+      "width": 3840,
+      "height": 2160,
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "nb_frames": "2256",
+      "duration": "94.000000",
+      "avg_frame_rate": "24/1",
+      "bit_rate": "64067252",
+      "color_space": "bt709",
+      "sha256": "934b54c22bcae3ef5d6724ffbff273b7f760420b7d38c68287199babbc6d110c",
+      "bytes": 755766379,
+      "audio": {
+        "codec_name": "aac",
+        "channels": 2,
+        "sample_rate": "44100",
+        "duration": "94.000000",
+        "start_time": "0.000000"
+      },
+      "correlation": [
+        {
+          "start": 13,
+          "lag_s": 0.0,
+          "correlation": 0.999697
+        },
+        {
+          "start": 43,
+          "lag_s": 0.0,
+          "correlation": 0.999884
+        },
+        {
+          "start": 80,
+          "lag_s": 0.0,
+          "correlation": 0.999929
+        }
+      ],
+      "full_decode": true,
+      "luma_range": [
+        88.13451385498047,
+        155.92372131347656
+      ],
+      "identical_sample_pairs": 0
+    }
+  }
+}
